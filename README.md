@@ -95,7 +95,7 @@ python3 bugscanx.py
 pip install .
 
 ```
-# Installations
+# Termux
 ```bash
 pkg update && pkg upgrade -y
 pkg install -y python git openssl-tool
