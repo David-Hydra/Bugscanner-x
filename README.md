@@ -102,7 +102,7 @@ pkg install -y python git openssl-tool
 pip install --upgrade pip
 
 # From source
-git clone https://github.com/David-Hydra/Bugscanner-x.git
+git clone -4 https://github.com/David-Hydra/Bugscanner-x.git
 cd Bugscanner-x
 ```
 # Run directly
