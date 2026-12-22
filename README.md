@@ -1,16 +1,14 @@
-# Bugscanner-x
-
 <div align="center">
-    <img src="https://raw.githubusercontent.com/FreeNetLabs/bugscanx/refs/heads/main/assets/logo.png" width="128" height="128"/>
+    <img src="https://raw.githubusercontent.com/David-Hydra/Bugscanner-x/main/assets/IMG-20261222-WA9062.jpg" width="256" height="256"/>
     <h1>BugScanX</h1>
     <p><b>All-in-One Tool for Finding SNI Bug Hosts</b></p>
 </div>
 
 <p align="center">
-    <img src="https://img.shields.io/github/stars/FreeNetLabs/bugscanx?color=e57474&labelColor=1e2528&style=for-the-badge"/>
+    <img src="https://img.shields.io/github/stars/David-Hydra/Bugscanner-x?color=e57474&labelColor=1e2528&style=for-the-badge"/>
     <img src="https://img.shields.io/pypi/dm/bugscan-x?color=67b0e8&labelColor=1e2528&style=for-the-badge"/>
     <img src="https://img.shields.io/pypi/v/bugscan-x?color=8ccf7e&labelColor=1e2528&style=for-the-badge"/>
-    <img src="https://img.shields.io/github/license/FreeNetLabs/bugscanx?color=f39c12&labelColor=1e2528&style=for-the-badge"/>
+    <img src="https://img.shields.io/github/license/David-Hydra/Bugscanner-x?color=f39c12&labelColor=1e2528&style=for-the-badge"/>
 </p>
 
 ## 🎯 Overview
@@ -90,7 +88,7 @@ sudo apt install -y python3 python3-pip python3-venv git
 pip install bugscan-x
 
 # Or from source
-git clone https://github.com/FreeNetLabs/bugscanx.git
-cd bugscanx
+git clone https://github.com/David-Hydra/Bugscanner-x.git
+cd Bugscanner-x
 pip install -r requirements.txt
 pip install .
