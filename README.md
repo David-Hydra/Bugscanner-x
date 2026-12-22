@@ -15,9 +15,9 @@
 
 **BugScanX** is a specialized bug host discovery tool designed for finding working SNI/HTTP hosts suitable for tunneling applications. It enables users to discover bug hosts that can be used to create configurations for various tunneling and VPN applications, providing unrestricted internet access.
 
-## ✨ Features
+##  Features
 
-### 🎯 Host Scanner
+###  Host Scanner
 
 Advanced multi-mode bug host scanning with specialized capabilities:
 
@@ -56,7 +56,7 @@ Comprehensive analysis for SNI bug hosts including DNS records and SSL certifica
 
 Professional-grade file processing with smart splitting, merging, deduplication, and filtering tools.
 
-### 🧪 SNI Testing Suite (New)
+### SNI Testing Suite (New)
 
 Dedicated multi-mode SNI testing engine with live progress and reporting:
 
@@ -74,47 +74,40 @@ Dedicated multi-mode SNI testing engine with live progress and reporting:
 - Network access to target hosts on port 443/80 (no root required)
 - Optional: `git` if installing from source
 
-## ⚡ Quick Start
+##  Quick Start
 
-### 🚀 Installation
+###  Installation
 
-#### 🐧 Kali Linux / Debian / Ubuntu
+####  Kali Linux / Debian / Ubuntu
 
 ```bash
 sudo apt update
 sudo apt install -y python3 python3-pip python3-venv git
 
-# Install from PyPI
-pip install bugscan-x
-
-# Or from source
+# From source (recommended for this fork)
 git clone https://github.com/David-Hydra/Bugscanner-x.git
 cd Bugscanner-x
-pip install -r requirements.txt
-pip install .
-```
-### 🚀 Installation
 
-#### Termux
+# Run directly
+python3 bugscanx.py
+
+# Or install as a command (if pyproject.toml / setup.py exists)
+pip install .
+
+```
+# Installations
 ```bash
 pkg update && pkg upgrade -y
-pkg install -y python python-pip git openssl-tool
+pkg install -y python git openssl-tool
+pip install --upgrade pip
 
-# Install from PyPI
-pip install bugscan-x
-
-# Or from source
+# From source
 git clone https://github.com/David-Hydra/Bugscanner-x.git
 cd Bugscanner-x
-pip install -r requirements.txt
-pip install .
+```
+# Run directly
+```bash
+python bugscanx.py
 
-```
-# Primary command
-```bash
-bugscanx
-```
-# Alternative commands
-```bash
-bugscan-x
-bx 
+# Or install as a command (if pyproject.toml / setup.py exists)
+pip install . 
