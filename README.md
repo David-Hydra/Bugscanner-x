@@ -92,3 +92,29 @@ git clone https://github.com/David-Hydra/Bugscanner-x.git
 cd Bugscanner-x
 pip install -r requirements.txt
 pip install .
+```
+### 🚀 Installation
+
+#### Termux
+```bash
+pkg update && pkg upgrade -y
+pkg install -y python python-pip git openssl-tool
+
+# Install from PyPI
+pip install bugscan-x
+
+# Or from source
+git clone https://github.com/David-Hydra/Bugscanner-x.git
+cd Bugscanner-x
+pip install -r requirements.txt
+pip install .
+
+```
+# Primary command
+```bash
+bugscanx
+```
+# Alternative commands
+```bash
+bugscan-x
+bx 
